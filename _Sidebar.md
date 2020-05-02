@@ -1,4 +1,4 @@
 **Introducción**
 * [Presentación](Home)
 * [Capacitación](Capacitacion)
-* [Anáisis de plataformas](Analisis-herramientas)
+* [Análisis de herramientas](Analisis-herramientas)

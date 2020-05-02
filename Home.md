@@ -18,9 +18,3 @@ Desde la Suite de El Futuro está en el Monte se podrá acceder al siguiente con
 - *Marketplace*: plataforma donde las comunidades y socios de *El futuro está en el Monte* pueden publicar sus proyectos que requieren donaciones.
 - *Garantías*: Sociedades de Garantía Recíproca. *DESCRIBIR*.
 - *Carbono*: compensación de emisiones. *No está en el diagrama de la Suite aún*.
-
-
-Desde aquí se puede acceder a toda la documentación del proyecto.
-
-- [Capacitación](Capacitacion)
-- [Analisis Herramientas](Analisis Herramientas)
