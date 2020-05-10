@@ -15,3 +15,17 @@ La información para desarrolladores se encuentra [aquí](https://developers.rsk
 ## Giveth
 
 [Giveth Dapp](https://wiki.giveth.io/dapp) es la plataforma de donaciones desde donde partió *Blockchain 4 Humanity*.
+
+## Tecnologías
+
+En esta sección se listan las tecnologías de base utilizadas en el sistema:
+
+- [Truffle Suite](https://www.trufflesuite.com/): herramientas para el desarrollo de smart contracts de Ethereum.
+    - [Truffle](https://www.trufflesuite.com/docs/truffle/overview): framework para el desarrollo,  testing y deploy de smart contracts.
+    - [Ganache](https://www.trufflesuite.com/docs/ganache/overview): blockchain Ethereum local de desarrollo, accesible a través de UI y CLI.
+- [Solidity](https://solidity.readthedocs.io): lenguaje de alto nivel orientado a objetos para la implementación de smart contract de Ethereum.
+- [Aragon](https://aragon.org): suite de aplicaciones y servicios para organizaciones desentralizadas.
+- [IPFS](https://ipfs.io): sistema distribuido peer-to-peer para el almacenamiento de archivos.
+- [Node.js](https://nodejs.org): Javascript runtime.
+- [NPM](https://www.npmjs.com): Node Package Manager.
+- [NVM](https://github.com/nvm-sh/nvm): Node Version Manager.
