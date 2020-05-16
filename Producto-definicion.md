@@ -8,13 +8,19 @@ Esta definción está basada en la [definición del producto de Giveth](https://
 
 ## Resumen
 
-El sistema consiste de:
+El sistema consiste de las siguientes entidades principales:
 
 - [**DACs**](#product-definition-dac) (*Decentralised Altruistic Community*). Cada DAC es una comunidad construida alrededor de una causa a la que los usuarios pueden donar. Un DAC es propiedad de un *Delegate* que puede delegar las donaciones a *Campaigns* que financian acciones que apoyan la misión del DAC.
 - [**Campaigns**](#product-definition-campaign) son proyectos individuales que son propiedad de un *Campaign Manager*. Estos proyectos tienen *Milestones* a través de los cuales el proyecto puede obtener financiación.
 - [**Milestones**](#product-definition-milestone) son hitos dentro de una *Campaign* y son la única forma de obtener donaciones del sistema. Los hitos propuestos deben ser aprobados por el *Campaign Manager* y deben seguir un flujo de trabajo donde varias personas puedan interactuar con él, para garantizar que se logre el hito.
 
-**Existen 7 roles:**
+Estas entidades manejan el flujo de donaciones en el sistema. Las relaciones entre ellas se representan en la [Figura 1](#product-definition-fig-relations). Cada una de estas entidades corresponde a uno o más *smart contracts*.
+
+![Relations between DACs, Campaigns and Milestones](images/product-definition/relations.svg)
+
+<a name="product-definition-fig-relations">Figura 1</a>: **Relación entre DACs, Campaigns y Milestones.** Los *DAC* y las *Campaigns* pueden vincularse entre sí, pero también pueden existir como entidades independientes. Se aplican reglas especiales a los *Milestones*: cada *Milestone* se puede vincular exactamente a una *Campaign*, pero pueden existir varios *Milestones* en una *Campaign*. Un *Milestone* no puede existir por sí solo sin una *Campaign* principal.
+
+**Existen 7 roles**
 
 - [**Campaign Manager**](#product-definition-campaign-manager): es el único propietario de una *Campaign* y puede financiar un *Milestone* con donaciones delegadas a la *Campaign*.
 - [**Campaign Reviewer**](#product-definition-campaign-reviewer): puede cancelar *Campaigns* y supervisar la finalización de cualquier *Milestone* dentro de la *Campaign*.
@@ -24,28 +30,25 @@ El sistema consiste de:
 - [**Milestone Reviewer**](#product-definition-milestone-reviewer): revisa la finalización de un *Milestone* (opcional).
 - [**Recipient**](#product-definition-recipient): recibe donaciones al completarse un *Milestone*.
 
+El alcance en el cual actúa cada rol puede verse en la [Figura 2](#product-definition-fig-role-locality).
+
+![Relations between DACs, Campaigns and Milestones](images/product-definition/role-locality.svg)
+
+<a name="product-definition-fig-role-locality">Figura 2</a>: **Alcance de roles.** Todos los roles tienen un alcance limitado. Cada *DAC* contiene exactamente un *Delegate*, cada *Campaign* tiene un *Campaign Manager* y un *Campaign Reviewer* y cada *Milestone* tiene un *Milestone Manager*, un *Milestone Reviewer* y un *Recipient*. El *Giver* no está explícitamente asociado con ninguna entidad, pero puede interactuar con todas ellas.
+
 Cada entidad dentro del sistema está representada por una *RSK Address*. Por ahora, estas son cuentas simples creadas al registrarse; eventualmente, estos roles podrían ser cubiertos por un multisig, oráculo, DAO, etc.
 
 ## Detalle
 
-Hay 3 entidades distintas en el sistema que manejan el flujo de donaciones. Las relaciones entre ellas se representan en la [Figura 1](#product-definition-fig-relations). Cada una de estas entidades corresponde a uno o más *smart contracts*.
-
-![Relations between DACs, Campaigns and Milestones](images/product-definition/relations.svg)
-
-<a name="product-definition-fig-relations">Figura 1</a>: **Relación entre DACs, Campaigns y Milestones.** Los *DAC* y las *Campaigns* pueden vincularse entre sí, pero también pueden existir como entidades independientes. Se aplican reglas especiales a los *Milestones*: cada *Milestone* se puede vincular exactamente a una *Campaign*, pero pueden existir varios *Milestones* en una *Campaign*. Un *Milestone* no puede existir por sí solo sin una *Campaign* principal.
+Se describirá cómo es el flujo de donaciones a través de las entidades y qué acciones puede tomar cada uno de los roles en el sistema.
 
 ### <a name="product-definition-giver">Giver</a>
 
-El término *Giver* describe a cualquier usuario de la plataforma que realiza una donación a una *DAC*, *Campaign* o *Milestone*. En la [Figura 2](#product-definition-fig-money-flow) se pueden ver todos los flujos de donaciones del usuario. Los *Giver* pueden interactuar con las 3 entidades, pero no son explícitamente parte de ninguna, a menos que elijan unirse a un *DAC* o asumir también otro rol. El alcance en el cual actúa cada rol puede verse en la [Figura 3](#product-definition-fig-role-locality). Los casos de uso del usuario pueden verse en la [Figura 4](#product-definition-fig-giver-usecase).
+El término *Giver* describe a cualquier usuario de la plataforma que realiza una donación a una *DAC*, *Campaign* o *Milestone*. En la [Figura 3](#product-definition-fig-money-flow) se pueden ver todos los flujos de donaciones del usuario. Los *Giver* pueden interactuar con las 3 entidades, pero no son explícitamente parte de ninguna, a menos que elijan unirse a un *DAC* o asumir también otro rol. Los casos de uso del usuario pueden verse en la [Figura 4](#product-definition-fig-giver-usecase).
 
 ![Money Flow](images/product-definition/money-flow.svg)
 
-<a name="product-definition-fig-money-flow">Figura 2</a>: **Flujo de donaciones.** Un *Giver* puede dar *R-BTC* a un *DAC*, una *Campaign* o directamente a un *Milestone*. Desde un *DAC*, el dinero puede delegarse en una *Campaign* y desde allí, las donaciones pueden bloquearse en un *Milestone* dentro de la *Campaign* a la que se donaron los fondos. La única forma en que un *Recipient* puede retirar fondos del sistema es completando con éxito un *Miestone*.
-
-
-![Relations between DACs, Campaigns and Milestones](images/product-definition/role-locality.svg)
-
-<a name="product-definition-fig-role-locality">Figure 3</a>: **Alcance de roles.** Todos los roles tienen un alcance limitado. Cada *DAC* contiene exactamente un *Delegate*, cada *Campaign* tiene un *Campaign Manager* y un *Campaign Reviewer* y cada *Milestone* tiene un *Milestone Manager*, un *Milestone Reviewer* y un *Recipient*. El *Giver* no está explícitamente asociado con ninguna entidad, pero puede interactuar con todas ellas.
+<a name="product-definition-fig-money-flow">Figura 3</a>: **Flujo de donaciones.** Un *Giver* puede dar *R-BTC* a un *DAC*, una *Campaign* o directamente a un *Milestone*. Desde un *DAC*, el dinero puede delegarse en una *Campaign* y desde allí, las donaciones pueden bloquearse en un *Milestone* dentro de la *Campaign* a la que se donaron los fondos. La única forma en que un *Recipient* puede retirar fondos del sistema es completando con éxito un *Miestone*.
 
 ![Giver Use Case Diagram](images/product-definition/giver-usecase.svg)
 
