@@ -1,4 +1,4 @@
-# Definición de producto
+# Definición del producto
 
 Plataforma de Donaciones de El Futuro está en el Monte.
 
@@ -44,7 +44,7 @@ Se describirá cómo es el flujo de donaciones a través de las entidades y qué
 
 ### <a name="product-definition-giver">Giver</a>
 
-El término *Giver* describe a cualquier usuario de la plataforma que realiza una donación a una *DAC*, *Campaign* o *Milestone*. En la [Figura 3](#product-definition-fig-money-flow) se pueden ver todos los flujos de donaciones del usuario. Los *Giver* pueden interactuar con las 3 entidades, pero no son explícitamente parte de ninguna, a menos que elijan unirse a un *DAC* o asumir también otro rol. Los casos de uso del usuario pueden verse en la [Figura 4](#product-definition-fig-giver-usecase).
+El término *Giver* describe a cualquier usuario de la plataforma que realiza una donación a una *DAC*, *Campaign* o *Milestone*. En la [Figura 3](#product-definition-fig-money-flow) se pueden ver todos los flujos de donaciones del usuario. Los *Giver* pueden interactuar con las 3 entidades, pero no son explícitamente parte de ninguna, a menos que elijan unirse a una *DAC* o asumir también otro rol. Los casos de uso del usuario pueden verse en la [Figura 4](#product-definition-fig-giver-usecase).
 
 ![Money Flow](images/product-definition/money-flow.svg)
 
