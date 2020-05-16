@@ -25,6 +25,8 @@ En esta sección se listan las tecnologías de base utilizadas en el sistema:
 - [NVM](https://github.com/nvm-sh/nvm): Node Version Manager.
 - [Solidity](https://solidity.readthedocs.io): lenguaje de alto nivel orientado a objetos para la implementación de smart contract de Ethereum.
 - [Web3](https://web3js.readthedocs.io): Cliente JavaScript para interactuar con Ethereum.
+- [Feathers](https://feathersjs.com): REST API usando JavaScript.
+- [MongoDB](https://www.mongodb.com): Base de datos No SQL.
 - [IPFS](https://ipfs.io): sistema distribuido peer-to-peer para el almacenamiento de archivos.
 - [Aragon](https://aragon.org): suite de aplicaciones y servicios para organizaciones desentralizadas.
 - [Truffle Suite](https://www.trufflesuite.com/): herramientas para el desarrollo de smart contracts de Ethereum.

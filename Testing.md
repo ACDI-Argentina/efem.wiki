@@ -8,7 +8,7 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-giver) d
 
 ### Registrarse
 
-
+- [Issue #1](https://github.com/ACDI-Argentina/efem-dapp-ui/issues/1): No se almacena foto de perfil
 
 
 

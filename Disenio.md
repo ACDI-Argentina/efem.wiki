@@ -4,7 +4,7 @@ En este apartado se describen los aspectos de diseño de la plataforma de Crowdf
 
 ## Visión general de la arquitectura
 
-![EFEM Arquitecture Overview](architecture-overview.png)
+![EFEM Arquitecture Overview](images/architecture-overview.png)
 
 Como se observa, el usuario se conecta a una aplicación web desentralizada (Dapp), la cual interactúa con Feathers y con la blockchain de RSK para el almacenamiento de datos on-chain.
 
