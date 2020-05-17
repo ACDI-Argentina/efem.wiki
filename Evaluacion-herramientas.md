@@ -1,6 +1,6 @@
-# Análisis de herramientas
+# Evaluación de herramientas
 
-En esta sección se describen las principales herramientas que han sido analizadas en el proyecto.
+En esta sección se describen las principales herramientas que han sido evaluadas en el proyecto.
 
 ## Giveth
 

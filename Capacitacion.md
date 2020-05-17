@@ -32,3 +32,5 @@ En esta sección se listan las tecnologías de base utilizadas en el sistema:
 - [Truffle Suite](https://www.trufflesuite.com/): herramientas para el desarrollo de smart contracts de Ethereum.
     - [Truffle](https://www.trufflesuite.com/docs/truffle/overview): framework para el desarrollo,  testing y deploy de smart contracts.
     - [Ganache](https://www.trufflesuite.com/docs/ganache/overview): blockchain Ethereum local de desarrollo, accesible a través de UI y CLI.
+- [Portis](https://www.portis.io)
+- [MetaMask](https://metamask.io): Crypto wallet y gateway a Dapps.
