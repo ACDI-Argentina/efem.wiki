@@ -20,7 +20,12 @@ El sistema utiliza una base de datos MongoDB. A continuación se presenta el esq
 
 *Documents*
 
-- *users*: registra todos los usuarios registrados en el sistema. Se los identifica por un *_id* subrrogado y la *address* de la wallet con la cual firmó el mensaje para identificarlo. Se almacena su *name*, *email* y *avatar*. El *avatar* contiene el *CID* de la imágen en *IPFS*. Además, almacena datos de auditoría como *createdAt* y *updatedAt*.
+Los *documents* son identificados por un identificador subrrogado denominado *_id*. Todos los *documents* almacenan datos de auditoría como *createdAt* y *updatedAt*. Los datos que hacen referencia a imágenes almacenan el *CID* de *IPFS*
+
+- *users*: registra todos los usuarios registrados en el sistema. Registra la *address* de la wallet con la cual firmó el mensaje para identificar al usuario. Se almacena su *name*, *email* y *avatar*.
+
+- *dacs*: registra todas las DACs del sistema. Se las identifica por un *_id* subrrogado. Se relaciona con *users* a través del *ownerAddress*, la cual indica desde qué wallet se creó la DAC.
+
 
 ## Smart Contracts
 

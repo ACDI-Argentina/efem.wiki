@@ -1,4 +1,4 @@
-# Manual de usuario técnico
+# Instrucciones de uso
 
 En este apartado se describen las acciones que debe hacer un usuario para utilizar la aplicación.
 
@@ -40,3 +40,11 @@ Una vez autenticado, el usuario debe autorizar a la dapp a utilizar dicha wallet
 El usuario debe presionar el botón *Register* para iniciar la registración. La registración requiere que el usuario firme un mensaje para probar que es dueño de la cuenta. Ver [MetaMask Signature Request](https://metamask.zendesk.com/hc/en-us/articles/360015488751-Signature-Request-Warnings-eth-sign).
 
 Completar el perfil especificando nombre, email, foto y link de una red social.
+
+## Crear una DAC
+
+Para crear una DAC, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Delegates](Definicion-producto#product-definition-delegate) (*efem-dapp-feathers/config/default.json -> delegateWhitelist*).
+
+El usuario debe presionar el botón *Create a Fund*.
+
+Completar el nombre, explicación, foto y enlace donde se encuentra la comunidad.

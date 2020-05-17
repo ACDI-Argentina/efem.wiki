@@ -1,8 +1,7 @@
 **Introducción**
 * [Presentación](Home)
 * [Definición del producto](Producto-definicion)
-* [Manual técnico](Manual-tecnico)
-* [Análisis](Analisis)
+* [Instrucciones de uso](Instrucciones-uso)
 * [Diseño](Disenio)
 * [Testing](Testing)
 * [Capacitación](Capacitacion)
