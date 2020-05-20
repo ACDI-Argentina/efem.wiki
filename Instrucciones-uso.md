@@ -48,3 +48,5 @@ Para crear una DAC, el usuario debe estar registrado y su *address* de la wallet
 El usuario debe presionar el botón *Create a Fund*.
 
 Completar el nombre, explicación, foto y enlace donde se encuentra la comunidad.
+
+## Donar a una DAC

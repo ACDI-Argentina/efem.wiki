@@ -9,3 +9,4 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-giver) d
 - Crear wallet
 - Registrarse
 - Crear DAC
+- Donar a DAC
