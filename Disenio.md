@@ -34,30 +34,45 @@ En esta sección de describen los principales smart contracts utilizados en el s
 
 ### Liquid Pledging
 
-El código del contrato puede obtenerse desde [aquí](https://github.com/Giveth/liquidpledging).
-
 Permite la distribución de los fondos, conservando la propiedad de los mismos sobre los donantes originales.
 
-A continuación se presenta un diagrama de clases con la estructura del contrato.
+A partir de los *Admins (Giver, Delegate, Project)* se crean los compromisos de pagos, denominados *Pledges*. Los *Pledges* pueden ser tranferidos entre los distintos *Admins* registrados.
+Los fondos entrantes (donaciones) al sistema se almacenan en el contrato *Vault*, el cual lleva registro de todos los pagos y sus estados. Los pagos son registrados como un lista de *Payment*. La salida de los fondos es descontada de el *Vault*.
 
-![EFEM Liquid Pledging](images/smart-contract/liquid-pledging.svg)
+A continuación se visualizan las entidades más importantes del contrato:
 
-En este contrato se almacenan los *Admins*, que pueden ser *Giver* o *Delegate*, cuyas identificaciones son utilizadas para realizar las donaciones.
+![EFEM Liquid Pledging - Entities](images/smart-contract/liquid-pledging-entities.svg)
 
-Además, se crean los *Pledge* asociados a la identificación de los *Admins*. En el *Pledge* es agregago el monto donado.
+El siguiente diagrama presenta todos los componentes del contrato que implementan el comportamiento del mismo.
 
-### Vault
+![EFEM Liquid Pledging - Components](images/smart-contract/liquid-pledging-components.svg)
 
-El código del contrato puede obtenerse desde [aquí](https://github.com/Giveth/vaultcontract).
-
-Almacena los fondos nativos (ETH, RBTC). **Importante:** *"This version of the vault only holds ether (once tested, it will be upgraded to hold tokens as well), ether can be sent directly to the vault (effectively using the fall back fucntion) or by calling receiveEther(). If tokens are sent to the Vault, at this point, they will be lost."   *
+El código del contrato puede obtenerse desde [aquí](https://github.com/Giveth/liquidpledging).
 
 ## DAC
 
-### Flujo de creación en Giveth 
+### Flujo de creación y donación en Giveth
+
+Giveth requiere del almacenamiento off-chain de la DAC en la base de datos MongoDB, con datos previamente cargados por el usuario y completados con los datos provenientes de la blockchain.
+
+El datos común entre la inserseción y la actualización de la DAC en la base de datos es el *txHash* de la transacción en la blockchain con la cual se agregó el Delegate en el smart contract de LiquidPledging (*liquidPledging.addDelegate*).
+
+A continuación se visualiza el flujo de creación de una DAC.
 
 ![EFEM Create DAC Flow - Giveth](images/create-dac-flow-giveth.svg)
 
+Una vez creada la DAC, en el flujo de donación a esta áltima se interactúa con el smart contract LiquidPledging nuevamente (*liquidPledging.donate*), especificando la identificación del *Delagate* de la DAC, insertado durante la creación de la DAC.
+
+La donación es insertada en la base de datos MongoDB y actualizada porterirmente con los datos del *Pledge* asociado.
+
+Este flujo de donación se visualiza a continuación.
+
+![EFEM Donate DAC Flow - Giveth](images/donate-dac-flow-giveth.svg)
+
 ### Flujo de creación en b4H 
 
+La creación de la DAC en *b4H* es más simple, puesto que no interactúa con el smart contract de LiquidPledging. Solamente inserta la DAC en la base de datos MongoDB. A continuación se muestra este flujo.
+
 ![EFEM Create DAC Flow - b4H](images/create-dac-flow-b4H.svg)
+
+Cuando se intenta realizar la donación, la Dapp está siguiendo el mismo flujo que donación que en Giveth, pero como la DAC no cuenta con datos provenientes de la blockchain (*Dalegate Id*), entonces falla.
