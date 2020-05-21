@@ -28,12 +28,29 @@ Los *documents* son identificados por un identificador subrrogado denominado *_i
 
 - *dacs*: registra todas las DACs del sistema. Se relaciona con *users* a través del *ownerAddress*, la cual indica desde qué wallet se creó la DAC.
 
-
 ## Smart Contracts
+
+En esta sección de describen los principales smart contracts utilizados en el sistema.
 
 ### Liquid Pledging
 
-![EFEM Liquid Pledging](images/liquid-pledging.svg)
+El código del contrato puede obtenerse desde [aquí](https://github.com/Giveth/liquidpledging).
+
+Permite la distribución de los fondos, conservando la propiedad de los mismos sobre los donantes originales.
+
+A continuación se presenta un diagrama de clases con la estructura del contrato.
+
+![EFEM Liquid Pledging](images/smart-contract/liquid-pledging.svg)
+
+En este contrato se almacenan los *Admins*, que pueden ser *Giver* o *Delegate*, cuyas identificaciones son utilizadas para realizar las donaciones.
+
+Además, se crean los *Pledge* asociados a la identificación de los *Admins*. En el *Pledge* es agregago el monto donado.
+
+### Vault
+
+El código del contrato puede obtenerse desde [aquí](https://github.com/Giveth/vaultcontract).
+
+Almacena los fondos nativos (ETH, RBTC). **Importante:** *"This version of the vault only holds ether (once tested, it will be upgraded to hold tokens as well), ether can be sent directly to the vault (effectively using the fall back fucntion) or by calling receiveEther(). If tokens are sent to the Vault, at this point, they will be lost."   *
 
 ## DAC
 
