@@ -50,3 +50,26 @@ El usuario debe presionar el botón *Create a Fund*.
 Completar el nombre, explicación, foto y enlace donde se encuentra la comunidad.
 
 ## Donar a una DAC
+
+**No funciona porque el smart contract liquidpledging no está vinculado con la base de datos.**
+
+## Crear una Campaign
+
+Para crear una Campaign, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Campaign Manager](Definicion-producto#product-definition-campaign-manager) (*efem-dapp-feathers/config/default.json -> projectOwnerWhitelist*).
+
+También se requiere tener registrados usuarios en la lista blanca de [Campaign Reviewer](Definicion-producto#product-definition-campaign-reviewer) (*efem-dapp-feathers/config/default.json -> reviewerWhitelist*)
+
+El usuario debe presionar el botón *Start a Campaign*.
+
+Completar el nombre, explicación, foto y enlace donde se encuentra la comunidad. Además, debe seleccionarse un *Campaign Reviewer*.
+
+## Crear un Milestone
+
+Para crear un Milestone, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Campaign Manager](Definicion-producto#product-definition-campaign-manager) (*efem-dapp-feathers/config/default.json -> projectOwnerWhitelist*).
+
+También se requiere tener registrados usuarios en la lista blanca de [Milestone Reviewer](Definicion-producto#product-definition-milestone-reviewer) (*efem-dapp-feathers/config/default.json -> reviewerWhitelist*)
+
+El usuario debe ingresar a la Campaign y desde allí presionar el botón *Add Milestone*.
+
+Completar el nombre, explicación y foto. Además, debe seleccionarse un *Milestone Reviewer*. Debe completar la address RSK [Recipient](Definicion-producto#product-definition-recipient) a donde se enviarán los fondos una vez que el milestone sea completado. Por defecto es la address del usuario autenticado.
+También debe definirse el monto máximo en moneda FIAT esperada para el Milestone.

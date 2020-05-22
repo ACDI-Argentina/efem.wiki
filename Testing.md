@@ -4,9 +4,37 @@ En este apartado se describen las pruebas realizadas sobre la plataforma de Crow
 
 ## <a name="testing-giver">Giver</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-giver) de un *Giver*.
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-giver-usecase) de un *Giver*.
 
-- Crear wallet
-- Registrarse
-- Crear DAC
-- Donar a DAC
+- **Crear wallet**: Funciona
+- **Registrarse**: Funciona
+- **Actualizar Perfil**: Funciona
+- **Crear DAC**: Funciona
+- **Donar a DAC**: **No funciona porque no está vinculado el liquidpledging con la base de datos.**
+- Donar a Campaign
+- Donar a Milestone
+- **Crear Campaign**: Funciona
+- Aceptar Nominación a Rol
+- Rechazar Nominación a Rol
+- Aprobar Delegación
+- Rechazar Delegación
+- Retirar Donación
+
+## <a name="testing-delegate">Delegate</a>
+
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-delegate-usecase) de un *Delegate*.
+
+- **Modificar DAC**: **No funciona. El botón de actualización queda deshabilitado.**
+- **Cancelar DAC**: **No aparece el botón.**
+- Delegar donación a Campaign
+- Delegar donación a Milestone
+
+## <a name="testing-campaign-manager">Campaign Manager</a>
+
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-campaign-manager-usecase) de un *Campaign Manager*.
+
+- **Modificar Campaign**: Funciona
+- **Cancelar Campaign**: **No funciona. La cambia el estado.**
+- **Crear Milestone**: Funciona
+- **Cancelar Milestone**: **No se encuentra el botón**.
+- Financiar Milestone
