@@ -36,6 +36,8 @@ Los *documents* son identificados por un identificador subrrogado denominado *_i
     - *recipientAddress*: Recipient
     - *campaignReviewerAddress*: Reviewer de la Campaign asociada. **Averiguar por qué está redundante, ya que este dato podría obtenerse desde campaigns.reviewerAddress.**
 
+- *conversionrates*: registra todas las cotizaciones del Ether en las distintas monedas Fiat.
+
 ## Smart Contracts
 
 En esta sección de describen los principales smart contracts utilizados en el sistema.

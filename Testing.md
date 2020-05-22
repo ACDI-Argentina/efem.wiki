@@ -38,3 +38,33 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-camp
 - **Crear Milestone**: Funciona
 - **Cancelar Milestone**: **No se encuentra el botón**.
 - Financiar Milestone
+
+## <a name="testing-campaign-reviewer">Campaign Reviewer</a>
+
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-campaign-reviewer-usecase) de un *Campaign Reviewer*.
+
+- **Cancelar Campaign**: **No se encuentra el botón**.
+- **Aprobar Milestone completo**: Funciona.
+- **Rechazar Milestone completo**: **Permite hacerlo pero no impata el estado en la base de datos**.
+- **Cancelar Milestone**: **No se encuentra el botón**.
+
+## <a name="testing-milestone-manager">Milestone Manager</a>
+
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-milestone-manager-usecase) de un *Milestone Manager*.
+
+- **Marcar Milestone completado**: Funciona pero no se puede adjuntar pruebas porque arroja un error cuando se agrega un item. [Issue #6](https://github.com/ACDI-Argentina/efem-dapp-ui/issues/6).
+- **Cancelar Milestone**: **No se encuentra el botón**.
+
+## <a name="testing-milestone-reviewer">Milestone Reviewer</a>
+
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-milestone-reviewer-usecase) de un *Milestone Reviewer*.
+
+- **Aprobar Milestone completado**: Funciona pero no se puede adjuntar pruebas porque arroja un error cuando se agrega un item. [Issue #6](https://github.com/ACDI-Argentina/efem-dapp-ui/issues/6).
+- **Rechazar Milestone completo**: **Permite hacerlo pero no impata el estado en la base de datos**.
+- **Cancelar Milestone**: **No se encuentra el botón**.
+
+## <a name="testing-milestone-recipient">Recipient</a>
+
+Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-recipient-usecase) de un *Recipient*.
+
+- **Requerir pago de Milestone**: **El botón Colect pone el Milestone en estado Paid pero el pago en si se tiene  que hacer con el smart contract liquidpledging que no está completo**
