@@ -56,7 +56,7 @@ El término *Giver* describe a cualquier usuario de la plataforma que realiza un
 
 ### <a name="product-definition-dac">DAC</a>
 
-La DAC (Decentralised Altruistic Communities), es la entidad más general en el sistema. El propósito de un *DAC* es unir a los donantes en torno a una causa y brindarles la posibilidad de dar dinero a una causa sin tener que investigar las *Campaign* exactas, destinadas a hacer un cambio. El *Giver* puede recuperar cualquier dinero donado a un *DAC*, sin embargo, desaconsejamos encarecidamente a los que lo hagan. Los fondos permanecen en el *DAC* hasta que el *Giver* los recupere o los delegue en una *Campaign* o en un *Milestone*.
+La DAC (Decentralised Altruistic Communities), es la entidad más general en el sistema. El propósito de un *DAC* es unir a los donantes en torno a una causa y brindarles la posibilidad de dar dinero a una causa sin tener que investigar las *Campaign* exactas, destinadas a hacer un cambio. El *Giver* puede recuperar cualquier dinero donado a un *DAC*, sin embargo, desaconsejamos encarecidamente a los que lo hagan. Los fondos permanecen en el *DAC* hasta que el *Giver* los recupere o que un *Delegate* los delegue a en una *Campaign* o a un *Milestone*.
 
 #### <a name="product-definition-delegate">Delegate</a>
 
