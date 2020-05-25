@@ -51,7 +51,7 @@ Giveth, inicialmente, se constituyó por 4 layers:
 - *Data Layer Off-Chain*: almacena los datos off-chain de la aplicación.
 - *Application / Data Layer On-Chain*: blockchain utilizada para almacenar datos y ejecutar funciones a través de smart constracts.
 
-El principal smart contract de Giveth es [LiquidPledging](LiquidPledging), el cual mantiene los *Pledges* y la relación entre *PlegdeAdmin* (propietario). Los fondos son almacenados en el smart contract *Vault*.
+El principal smart contract de Giveth es [LiquidPledging](Liquid-pledging), el cual mantiene los *Pledges* y la relación entre *PlegdeAdmin* (propietario). Los fondos son almacenados en el smart contract *Vault*.
 
 La relación entre las entidades off-chain y on-chain se visualiza a continuación.
 
