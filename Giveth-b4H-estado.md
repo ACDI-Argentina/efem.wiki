@@ -20,21 +20,21 @@ En general, la aplicación cumple con los casos de uso registración de usuario 
 
 Se explica la arquitectura a alto nivel de Giveth, la cual es comportida en la mayoría de los aspectos por b4H.
 
-![Giveth Arquitectura 1](images/giveth-arquitectura-1)
+![Giveth Arquitectura 1](images/giveth-arquitectura-1.svg)
 
 La entrada al sistema se constituye por donaciones de los *Givers*, las cuales salen del sistema como fondos para financiar actividades que son recibidas por los *Recipients*. *Delegates* y *Manager* administran los fondos donados dentro del sistemas.
 
 Una vez que el *Giver* realiza la donación e ingresa los fondos, el sistema internamente los transfiere a las distintas entidades hasta que son retirados por los *Recipients*.
 
-![Giveth Arquitectura 2](images/giveth-arquitectura-2)
+![Giveth Arquitectura 2](images/giveth-arquitectura-2.svg)
 
 Las entidades principales del sistema son las *DAC*, *Campaign* y *Milestone*. Un *Giver* puede donar a cualquiera de estas entidades, pero los fondos únicamente puede retirarse a través de los *Milestones*.
 
-![Giveth Arquitectura 3](images/giveth-arquitectura-3)
+![Giveth Arquitectura 3](images/giveth-arquitectura-3.svg)
 
 La transferencia interna de un fondo entre entidades constituye un *Pledge*. Dicho *Pledge* posee un propietario, una cadena de delegados (*Delegates*) y opcionalmente un proyecto (*Project*) asignado el cual puede referirse a una *Campaign* o un *Milestone*. El owner refiere a un *PledgeAdmin*, pudiendo ser un *Giver*, *Delegate* o un *Project*. En el siguiente diagrama se visualizan dónde se ubican estas entidades en los distintos layers.
 
-![Giveth Arquitectura 4](images/giveth-arquitectura-4)
+![Giveth Arquitectura 4](images/giveth-arquitectura-4.svg)
 
 Giveth se constituye por 4 layers:
 
