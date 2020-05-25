@@ -1,4 +1,4 @@
-# Instrucciones de uso
+# Instrucciones de uso de b4H
 
 En este apartado se describen las acciones que debe hacer un usuario para utilizar la aplicación.
 
