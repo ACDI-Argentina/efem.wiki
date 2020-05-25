@@ -1,12 +1,14 @@
 # Análisis y diseño de Giveth y b4H
 
-En este apartado se explica el análisis y diseñi de *Giveth* y *b4H*, y se especifica cuál es el estado avance del software de cada uno al comienzo de la construcción de la plataforma de crowdfunding de *El Futuro está en el Monte*.
+En este apartado se explica el análisis y diseño de *Giveth* y *b4H* junto con la especificación del estado avance del software de cada uno al comienzo de la construcción de la plataforma de crowdfunding de *El Futuro está en el Monte*.
 
 Se mencionan algunas de la falencias de diseño encontradas durante el análisis.
 
+Se realiza una conclusión sobre cuál herramienta es más apropiada para iniciar el desarrollo de la plataforma de crowdfunding de *El Futuro está en el Monte*.
+
 ## Introducción
 
-[Giveth Dapp](https://wiki.giveth.io/dapp) es la plataforma de donaciones base que se analiza para iniciar el módulo de crowdunding de *El Futuro está en el Monte*. La herramienta está solo en mantenimiento, favorencido el desarrollo de [Common Stack](https://commonsstack.org/).
+[Giveth Dapp](https://wiki.giveth.io/dapp) es la plataforma de donaciones base que se analiza para iniciar el módulo de crowdunding de *El Futuro está en el Monte*. La herramienta está solo en mantenimiento, favoreciendo el desarrollo de [Common Stack](https://commonsstack.org/).
 
 La herramienta funciona sobre Ethereum Mainnet, vinculada a la blockchain Rinkeby Testnet a través de un [bridge](https://github.com/Giveth/giveth-bridge) por problemas de escalabilidad. El artículo [Tackling Ethereum scalability issues](https://medium.com/giveth/tackling-ethereum-scalability-issues-29bd700b5060) describe dicho problema.
 
@@ -22,11 +24,11 @@ La especificación funcional de Giveth y b4H es explicada en la [definición del
 
 Se hicieron pruebas mínimas de los casos de uso descritos en la definición del producto sobre una instalación de la aplicación de b4H. La descripción de dichas pruebas se encuentra en la sección de [Testing](Giveth-testing).
 
-En general, la aplicación cumple con los casos de uso registración de usuario y creación de DACs, Campaigns y Milestone pero no tiene implementados los casos de uso de donaciones y delegaciones, donde interviene la blockchain, por los motivos que se describirán en las próximas secciones.
+En general, la aplicación cumple con los casos de uso de registración de usuario y creación de DACs, Campaigns y Milestone pero no tiene implementados los casos de uso de donaciones y delegaciones, donde interviene la blockchain, por los motivos que se describirán en las próximas secciones.
 
 ## Diseño de Giveth
 
-Se explica la arquitectura y diseño a alto nivel de Giveth, la cual es comportida en la mayoría de los aspectos por b4H.
+Se explica la arquitectura y diseño a alto nivel de Giveth, la cual es compartida en la mayoría de los aspectos por b4H.
 
 ![Giveth Diseño 1](images/giveth/giveth-disenio-1.svg)
 
@@ -36,7 +38,7 @@ Una vez que el *Giver* realiza la donación e ingresa los fondos, el sistema int
 
 ![Giveth Diseño 2](images/giveth/giveth-disenio-2.svg)
 
-Las entidades principales del sistema son las *DAC*, *Campaign* y *Milestone*. Un *Giver* puede donar a cualquiera de estas entidades, pero los fondos únicamente puede retirarse a través de los *Milestones*.
+Las entidades principales del sistema son las *DAC*, *Campaign* y *Milestone*. Un *Giver* puede donar a cualquiera de estas entidades, pero los fondos únicamente pueden retirarse a través de los *Milestones*.
 
 ![Giveth Diseño 3](images/giveth/giveth-disenio-3.svg)
 
@@ -59,7 +61,7 @@ La relación entre las entidades off-chain y on-chain se visualiza a continuaci�
 
 Las entidades *Pledge* y *PledgeAdmin* son creadas por el smart contract *LiquidPledging* y se realiza un binding con las entidades off-chain a través de sus identificadores.
 
-Por [problemas de escalabilidad](https://medium.com/giveth/tackling-ethereum-scalability-issues-29bd700b5060) mencionados, Giveth incorporó el uso de una blockchain de Testing, la cual vincula con la blockchain productiva a través de un [bridge](https://github.com/Giveth/giveth-bridge). Sin entrar en detalles, la arquitectura de Giveth se modificó de la siguiente manera.
+Por [problemas de escalabilidad](https://medium.com/giveth/tackling-ethereum-scalability-issues-29bd700b5060) mencionados, Giveth incorporó el uso de una blockchain de Testing, la cual se vincula con la blockchain productiva a través de un [bridge](https://github.com/Giveth/giveth-bridge). Sin entrar en detalles, la arquitectura de Giveth se modificó de la siguiente manera.
 
 ![Giveth Diseño 6](images/giveth/giveth-disenio-6.svg)
 
@@ -139,4 +141,4 @@ A continuación me mencionan algunas de las ventajas y desventajas de cada soluc
 
 Como uno de los principales RNF de El Futuro está en el Monte es que la plataforma de crowdfunding funcione sobre RSK, se opta por el fork de *Blockchain 4 Humanity* como base de la plataforma, a pesar de contar actualmente con una comunidad más reducida que la original de Giveth. Además, dicha solución no requiere contar con una blockchain de testing.
 
-Para avazar sobre b4H se requiere diseñar una solución que complete el circuito para realizar donaciones y además mejores sus falencias, sobre todo en el diseño del smart contract LiquidPledging.
+Para avazar sobre b4H se requiere diseñar una solución que complete el circuito para realizar donaciones y además mejor sus falencias, sobre todo en el diseño del smart contract LiquidPledging.
