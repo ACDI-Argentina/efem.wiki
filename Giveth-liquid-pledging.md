@@ -7,11 +7,11 @@ Los fondos entrantes (donaciones) al sistema se almacenan en el contrato *Vault*
 
 A continuación se visualizan las entidades más importantes del contrato:
 
-![Liquid Pledging - Entities](images/liquid-pledging-entities.svg)
+![Liquid Pledging - Entities](images/giveth/liquid-pledging-entities.svg)
 
 El siguiente diagrama presenta todos los componentes del contrato que implementan el comportamiento del mismo.
 
-![Liquid Pledging - Components](images/liquid-pledging-components.svg)
+![Liquid Pledging - Components](images/giveth/liquid-pledging-components.svg)
 
 El código del contrato puede obtenerse desde [aquí](https://github.com/Giveth/liquidpledging).
 
@@ -23,12 +23,12 @@ Las transferencias de pledges del smart contract LiquidPledging pueden ser custo
 
 ### Campaign Plugin
 
-![Liquid Pledging - Campaign Plugin](images/liquid-pledging-campaign-plugin.svg)
+![Liquid Pledging - Campaign Plugin](images/giveth/liquid-pledging-campaign-plugin.svg)
 
 El plugin puede obtenerse desde [aquí](https://github.com/Giveth/lpp-campaign).
 
 ### Milestone Plugin
 
-![Liquid Pledging - Milestone Plugin](images/liquid-pledging-milestone-plugin.svg)
+![Liquid Pledging - Milestone Plugin](images/giveth/liquid-pledging-milestone-plugin.svg)
 
 El plugin puede obtenerse desde [aquí](https://github.com/Giveth/lpp-capped-milestone).

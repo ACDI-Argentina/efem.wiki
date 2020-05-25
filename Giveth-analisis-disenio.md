@@ -104,7 +104,7 @@ En la siguiente figura se observa cómo el binding entre los datos off-chain y o
 
 La creación de la DAC en *b4H* es más simple, puesto que no interactúa con el smart contract de LiquidPledging. Solamente inserta la DAC en la base de datos MongoDB. A continuación se muestra este flujo.
 
-![b4H Diseño 3](images/giveth/giveth-disenio-3.svg)
+![b4H Diseño 3](images/giveth/b4H-disenio-3.svg)
 
 Cuando se intenta realizar la donación, la Dapp está siguiendo el mismo flujo de donación que en Giveth, pero como la DAC no cuenta con datos provenientes de la blockchain (*Delegate Id*), entonces falla.
 
