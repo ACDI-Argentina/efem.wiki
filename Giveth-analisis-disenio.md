@@ -32,7 +32,7 @@ Se explica la arquitectura y diseño a alto nivel de Giveth, la cual es comparti
 
 ![Giveth Diseño 1](images/giveth/giveth-disenio-1.svg)
 
-La entrada al sistema se constituye por donaciones de los *Givers*, las cuales salen del sistema como fondos para financiar actividades que son recibidas por los *Recipients*. *Delegates* y *Manager* administran los fondos donados dentro del sistemas.
+La entrada al sistema se constituye por donaciones de los *Givers*, las cuales salen del sistema como fondos para financiar actividades que son recibidas por los *Recipients*. *Delegates* y *Manager* administran los fondos donados dentro del sistemas. Los *Reviewer* aprueban o rechazan que un trabajo esté completo para poder retirar los fondos.
 
 Una vez que el *Giver* realiza la donación e ingresa los fondos, el sistema internamente los transfiere a las distintas entidades hasta que son retirados por los *Recipients*.
 
