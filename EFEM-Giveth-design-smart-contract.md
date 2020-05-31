@@ -33,7 +33,7 @@ El principal smart contract de EFEM Giveth es [Crowdfunding Smart Contract](Desi
 
 A continuación se visualiza el flujo de creación de una DAC.
 
-![EFEM Giveth Diseño 5](images/design/efem-giveth-disenio-5.svg)
+![EFEM Giveth Diseño 5](images/design/efem-giveth-design-5.svg)
 
 La DAC es creada por un usuario registrado a través de la Dapp que se comunica con IPFS para subir la imágen de la DAC y obtener el CID de la misma. Una vez que se tienen todos los datos de DAC, incluido el CID de la imágen, los son enviados al [Dac Crowdfunding Smart Contract](Design-crowdfunding-smart-contract#Dac-crowdfunding) para crear la DAC en la Blockchain de RSK.
 
@@ -41,7 +41,7 @@ Una vez que la transacción es confirmada, se actualizan los datos en Dapp para 
 
 Una vez creada la DAC, se puede donar fondos a la misma como se muestra a continuación.
 
-![EFEM Giveth Diseño 6](images/design/efem-giveth-disenio-6.svg)
+![EFEM Giveth Diseño 6](images/design/efem-giveth-design-6.svg)
 
 El Giver realiza la donación a través de Dapp, la cual invoca al [Crowdfunding Smart Contract](Design-crowdfunding-smart-contract) con la identificación de la DAC (entityId) a la cual se hace la donación, el token y el monto.
 
