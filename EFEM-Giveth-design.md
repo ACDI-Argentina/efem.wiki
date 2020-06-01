@@ -27,7 +27,7 @@ EFEM Giveth se constituye de 4 layers:
 - *Data Layer Off-Chain*: almacena los datos off-chain de la aplicación.
 - *Application / Data Layer On-Chain*: blockchain RSK utilizada para almacenar datos y ejecutar funciones a través de smart constracts.
 
-El principal smart contract de EFEM Giveth es [Crowdfunding Smart Contract](Design-crowdfunding-smart-contract), el cual mantiene las donaciones y los presupuestos de las entidades Dacs, Campaigns y Milestones.
+El principal smart contract de EFEM Giveth es [Crowdfunding Smart Contract](EFEM-Giveth-crowdfunding-contract), el cual mantiene las donaciones y los presupuestos de las entidades Dacs, Campaigns y Milestones.
 
 ### Flujo de creación y donación en EFEM Giveth
 
@@ -48,3 +48,4 @@ El Giver realiza la donación a través de Dapp, la cual invoca al [Crowdfunding
 Una vez que la transacción es confirmada, se actualizan los datos en Dapp para presentar al usuario que la donación ha sido confirmada en la Blockchain. Este procesamiento se realiza vinculando el txHash devuelto por la transacción y el txHash del evento de donación a la DAC.
 
 El flujo de creación y donación para las Campaign y Milestones es análogo al presentado para las DACs.
+

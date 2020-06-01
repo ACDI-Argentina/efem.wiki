@@ -69,3 +69,11 @@ Notar que *EntityCrowdfunding* puede ser *DacCrowdfunding*, *CampaignCrowdfundin
 <a name="crowdfunding-sequence-withdraw-funds">Figura 6</a>: **Secuencia de retiro de fondos del sistema**
 
 El retiro de fondos se realiza a través del smart contract principal. Para retirar los fondos, el *MilestoneCrowdfunding* debe aceptar dicho retiro para luego instruir al *Vault* para que haga la transferencia al *Recipient* del Milestone.
+
+## Seguridad
+
+En el siguiente diagrama se visualiza qué rol puede ejecutar cada operación. La verificación se realiza embebida en el smart contract y depende de la definición y datos de la entidad con la cual se realiza la transacción.
+
+![Crowdfunding - Seguridad](images/design/contract/crowdfunding-security.svg)
+
+<a name="crowdfunding-security">Figura 7</a>: **Seguridad de acceso a las operación del smart contract**
