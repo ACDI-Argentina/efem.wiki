@@ -4,7 +4,7 @@ Permite registrar donaciones, transferencia de los fondos entre los presupuestos
 
 A continuación se visualizan los componentes que conforma el smart contract.
 
-![Crowdfunding - Componentes](images/design/contract/crowdfunding-components.svg)
+![Crowdfunding Contract Componentes](images/design/contract/crowdfunding-components.svg)
 
 <a name="crowdfunding-components">Figura 1</a>: **Componentes del smart contract Crowdfunding**
 
@@ -18,7 +18,7 @@ Como se observa, existen 5 smart contracts que constituyen la funcionalidad de c
 
 En el storage del smart contract de almacenan los datos on-chain de la aplicación como se visualizan a continuación.
 
-![Crowdfunding - Storage](images/design/contract/crowdfunding-storage.svg)
+![Crowdfunding Contract Storage](images/design/contract/crowdfunding-storage.svg)
 
 <a name="crowdfunding-storage">Figura 2</a>: **Datos On-Chain de la aplicación**
 
@@ -34,7 +34,7 @@ Los fujos y condicionales son de alto nivel y no se detallan todas las condicion
 
 ### Creación de DAC
 
-![Crowdfunding - Creación de DDACac Sequence](images/design/contract/crowdfunding-sequence-create-dac.svg)
+![Crowdfunding Contract Creación de DDACac Sequence](images/design/contract/crowdfunding-sequence-create-dac.svg)
 
 <a name="crowdfunding-sequence-create-dac">Figura 3</a>: **Secuencia de creación de DAC**
 
@@ -44,7 +44,7 @@ La creación de una Campaign y Milestone son análogos a este flujo, pero utiliz
 
 ### Donación a una DAC
 
-![Crowdfunding - Donación a una DAC Sequence](images/design/contract/crowdfunding-sequence-donate-dac.svg)
+![Crowdfunding Contract Donación a una DAC Sequence](images/design/contract/crowdfunding-sequence-donate-dac.svg)
 
 <a name="crowdfunding-sequence-donate-dac">Figura 4</a>: **Secuencia de donación a una DAC**
 
@@ -54,7 +54,7 @@ Las donaciones de una Campaign y Milestone son análogos a este flujo, pero util
 
 ### Transferencia de fondos
 
-![Crowdfunding - Transferencia de fondos Sequence](images/design/contract/crowdfunding-sequence-transfer-funds.svg)
+![Crowdfunding Contract Transferencia de fondos Sequence](images/design/contract/crowdfunding-sequence-transfer-funds.svg)
 
 <a name="crowdfunding-sequence-transfer-funds">Figura 5</a>: **Secuencia de transferencia de fondos entre entidades**
 
@@ -64,7 +64,7 @@ Notar que *EntityCrowdfunding* puede ser *DacCrowdfunding*, *CampaignCrowdfundin
 
 ### Retiro de fondos
 
-![Crowdfunding - Retiro de fondos Sequence](images/design/contract/crowdfunding-sequence-withdraw-funds.svg)
+![Crowdfunding Contract Retiro de fondos Sequence](images/design/contract/crowdfunding-sequence-withdraw-funds.svg)
 
 <a name="crowdfunding-sequence-withdraw-funds">Figura 6</a>: **Secuencia de retiro de fondos del sistema**
 
@@ -74,6 +74,6 @@ El retiro de fondos se realiza a través del smart contract principal. Para reti
 
 En el siguiente diagrama se visualiza qué rol puede ejecutar cada operación. La verificación se realiza embebida en el smart contract y depende de la definición y datos de la entidad con la cual se realiza la transacción.
 
-![Crowdfunding - Seguridad](images/design/contract/crowdfunding-security.svg)
+![Crowdfunding Contract Seguridad](images/design/contract/crowdfunding-security.svg)
 
 <a name="crowdfunding-security">Figura 7</a>: **Seguridad de acceso a las operación del smart contract**

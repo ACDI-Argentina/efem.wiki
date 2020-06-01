@@ -1,4 +1,4 @@
-# Análisis y diseño de Giveth y b4H
+# Análisis de Giveth y b4H
 
 En este apartado se explica el análisis y diseño de *Giveth* y *b4H* junto con la especificación del estado avance del software de cada uno al comienzo de la construcción de la plataforma de crowdfunding de *El Futuro está en el Monte*.
 
