@@ -1,6 +1,8 @@
-# Arquitectura
+# Arquitectura de EFEM Crowdfunding
 
-Se explica la arquitectura y diseño a alto nivel de *EFEM Crowdfunding*, la cual parte del diseño de *Giveth* y *b4H*, detallados en la sección de [análisis y diseño de Giveth y b4H](Giveth-b4H-architecture).
+Se explica la arquitectura y diseño de alto nivel de *EFEM Crowdfunding*, el cual parte del diseño de *Giveth* y *b4H* detallados en la sección de [análisis y diseño de Giveth y b4H](Giveth-b4H-architecture).
+
+La definición y especificación funcional de *EFEM Crowdfunding* son tratados en la [definición del producto](EFEM-Crowdfunding-definition). Se según se describe, el sistema cuenta con las siguientes entradas y salidas.
 
 ![EFEM Crowdfunding - Design 1](images/design/efem-crowdfunding-design-1.svg)
 
@@ -14,7 +16,7 @@ Una vez que el *Giver* realiza la donación e ingresa los fondos, el sistema int
 
 <a name="efem-crowdfunding-design-2">Figura 2</a>: **Funcionalidades principales de alto nivel**
 
-Las entidades principales del sistema son las *DAC*, *Campaign* y *Milestone*. Un *Giver* puede donar a cualquiera de estas entidades, pero los fondos únicamente pueden retirarse a través de los *Milestones*.
+Las entidades principales del sistema son las *DAC*, *Campaign* y *Milestone* como se describió en la definición del producto. Un *Giver* puede donar a cualquiera de estas entidades, pero los fondos únicamente pueden retirarse a través de los *Milestones*.
 
 ![EFEM Crowdfunding - Design 3](images/design/efem-crowdfunding-design-3.svg)
 
@@ -26,16 +28,17 @@ Cada entidad cuenta con un presupuesto (*Butget*) el cual puede ser modificado a
 
 <a name="efem-crowdfunding-design-4">Figura 4</a>: **Leyers de la aplicación**
 
-EFEM Giveth se constituye de 4 layers:
+EFEM Crowdfunding se constituye de 4 layers:
 
 - *Application Layer UI*: proporciona los servicios de interacción con los usuarios finales.
 - *Application Layer Feathers*: comunica la UI con la base de datos (off-chain), principalmente para la gestión de usuarios.
-- *Data Layer Off-Chain*: almacena los datos off-chain de la aplicación.
-- *Application / Data Layer On-Chain*: blockchain RSK utilizada para almacenar datos y ejecutar funciones a través de smart constracts.
+- *Data Layer Off-Chain Mongo DB*: almacena los datos off-chain de la aplicación.
+- *Data Layer Off-Chain IPFS*: almacena los archivos off-chain de la aplicación.
+- *Application / Data Layer On-Chain*: blockchain [RSK](https://www.rsk.co) utilizada para almacenar datos y ejecutar funciones a través de smart constracts.
 
 El principal smart contract de EFEM Crowdfunding es el [Crowdfunding Smart Contract](EFEM-Crowdfunding-contract), el cual mantiene las donaciones y los presupuestos de las entidades DACs, Campaigns y Milestones.
 
-### Flujo de creación y donación en EFEM Crowdfunding
+## Flujo de creación y donación en EFEM Crowdfunding
 
 A continuación se visualiza el flujo de creación de una DAC.
 
@@ -43,7 +46,7 @@ A continuación se visualiza el flujo de creación de una DAC.
 
 <a name="efem-crowdfunding-design-5">Figura 5</a>: **Flujo de creación de una DAC**
 
-La DAC es creada por un usuario registrado a través de la Dapp que se comunica con IPFS para subir la imágen representativa de la DAC y obtener el CID de la misma. Una vez que se tienen todos los datos de la DAC, incluido el CID de la imágen, los mismos son enviados al [DacCrowdfunding Smart Contract](EFEM-Crowdfunding-contract) para crear la DAC en la Blockchain de RSK.
+La DAC es creada por un usuario registrado a través de la Dapp que se comunica con IPFS para subir la imágen representativa y obtener el CID de la misma. Una vez que se tienen todos los datos de la DAC, incluido el CID de la imágen, los mismos son enviados al [DacCrowdfunding Smart Contract](EFEM-Crowdfunding-contract) para crear la DAC en la Blockchain de RSK.
 
 Una vez que la transacción es confirmada, se actualizan los datos en Dapp para presentar al usuario que la DAC ha sido creada en la Blockchain. Este procesamiento se realiza vinculando el txHash devuelto por la transacción y el txHash del evento de creación de la DAC.
 
@@ -58,4 +61,3 @@ El Giver realiza la donación a través de Dapp, la cual invoca al [Crowdfunding
 Una vez que la transacción es confirmada, se actualizan los datos en Dapp para presentar al usuario que la donación ha sido confirmada en la Blockchain. Este procesamiento se realiza vinculando el txHash devuelto por la transacción y el txHash del evento de donación a la DAC.
 
 El flujo de creación y donación para las Campaign y Milestones es análogo al presentado para las DACs.
-
