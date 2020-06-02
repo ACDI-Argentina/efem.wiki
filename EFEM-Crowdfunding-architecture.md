@@ -61,3 +61,11 @@ El Giver realiza la donación a través de Dapp, la cual invoca al [Crowdfunding
 Una vez que la transacción es confirmada, se actualizan los datos en Dapp para presentar al usuario que la donación ha sido confirmada en la Blockchain. Este procesamiento se realiza vinculando el txHash devuelto por la transacción y el txHash del evento de donación a la DAC.
 
 El flujo de creación y donación para las Campaign y Milestones es análogo al presentado para las DACs.
+
+## Diferencias en el diseño con Giveth y b4H
+
+A partir del análisis del diseño de Giveth y b4H, se realizó el diseño que aquí se documenta el cual se diferencia principalmente en los siguientes puntos:
+
+- *No necesita un bridge*: la plataforma no requiere de un bridge y funciona directamente sobre la blockchain de RSK.
+- *Datos On-Chain y Off-Chain*: se mantiene el esquema de DACs, campaigns, milestones, donaciones y presupuestos on-chain, sin cache en Feathers. Esto contribuye a la integridad y disponibilidad de los datos, a la vez que garantiza transparencia en el manejo de fondos. Por confidencialidad, los datos de los usuarios se mantienen off-chain al igual que las soluciones de base.
+- *Cantidad de smart contracts fija*: el manejo de los fondos en la blockchain se realiza a través de una cantidad fija de smart contracts según se describe en [aquí](EFEM-Crowdfunding-contract), a diferencia de Giveth que requiere del deploy de un smart contract por cada campaign y milestone. Esto reduce el costo por el uso de la plataforma y por tanto incrementa su escalabilidad.
