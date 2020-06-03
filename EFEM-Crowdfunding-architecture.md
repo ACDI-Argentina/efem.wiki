@@ -30,7 +30,7 @@ Cada entidad cuenta con un presupuesto (*Butget*) el cual puede ser modificado a
 
 EFEM Crowdfunding se constituye de 4 layers:
 
-- *Application Layer UI*: proporciona los servicios de interacción con los usuarios finales.
+- *Application Layer UI*: permite al usuario final interactuar con la plataforma de manera on-line. Además, ésta se comunica con los smart contracts en blockchain de RSK.
 - *Application Layer Feathers*: comunica la UI con la base de datos (off-chain), principalmente para la gestión de usuarios.
 - *Data Layer Off-Chain Mongo DB*: almacena los datos off-chain de la aplicación.
 - *Data Layer Off-Chain IPFS*: almacena los archivos off-chain de la aplicación.
