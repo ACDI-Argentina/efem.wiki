@@ -30,13 +30,11 @@ Cada entidad cuenta con un presupuesto (*Butget*) el cual puede ser modificado a
 
 EFEM Crowdfunding se constituye de 4 layers:
 
-- *Application Layer UI*: permite al usuario final interactuar con la plataforma de manera on-line. Además, ésta se comunica con los smart contracts en blockchain de RSK.
-- *Application Layer Feathers*: comunica la UI con la base de datos (off-chain), principalmente para la gestión de usuarios.
-- *Data Layer Off-Chain Mongo DB*: almacena los datos off-chain de la aplicación.
-- *Data Layer Off-Chain IPFS*: almacena los archivos off-chain de la aplicación.
-- *Application / Data Layer On-Chain*: blockchain [RSK](https://www.rsk.co) utilizada para almacenar datos y ejecutar funciones a través de smart constracts.
-
-El principal smart contract de EFEM Crowdfunding es el [Crowdfunding Smart Contract](EFEM-Crowdfunding-contract), el cual mantiene las donaciones y los presupuestos de las entidades DACs, Campaigns y Milestones.
+- Application Layer Dapp - React: dapp que permite al usuario final interactuar con la plataforma de manera on-line. Además, ésta se comunica con los smart contracts en blockchain de RSK.
+- Application Layer REST - Feathers: comunica la Dapp con la base de datos (off-chain) para la gestión de usuarios.
+- Data Layer Off-Chain - MongoDB: almacena los datos off-chain de la aplicación.
+- Data Layer Off-Chain - IPFS: almacena los archivos off-chain de la aplicación de manera desentralizada.
+- Application / Data Layer On-Chain - RSK: blockchain [RSK](https://www.rsk.co) utilizada para almacenar datos y ejecutar smart constracts. El principal smart contract es el [Crowdfunding](EFEM-Crowdfunding-contract) encargado de registrar y mantener todos los movimientos de fondos.
 
 ## Flujo de creación y donación en EFEM Crowdfunding
 
