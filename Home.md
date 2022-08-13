@@ -7,9 +7,7 @@ infraestructura [RSK](https://www.rsk.co/) y con un enfoque de ingeniería itera
 
 El conjunto de componentes de software que constituyen el tech stack será accesible al usuario a partir de una *Suite* de herramientas de El Futuro está en el Monte, integradas como un todo.
 
-
 ![EFEM Suite](images/efem-suite.svg)
-
 
 Desde la Suite de El Futuro está en el Monte se podrá acceder al siguiente conjunto de herramientas:
 
@@ -18,3 +16,4 @@ Desde la Suite de El Futuro está en el Monte se podrá acceder al siguiente con
 - *Marketplace*: plataforma donde las comunidades y socios de *El futuro está en el Monte* pueden publicar sus proyectos que requieren donaciones.
 - *Garantías*: Sociedades de Garantía Recíproca. *DESCRIBIR*.
 - *Carbono*: compensación de emisiones. *No está en el diagrama de la Suite aún*.
+
