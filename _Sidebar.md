@@ -1,6 +1,6 @@
 **Introducción**
 * [Presentación](Home)
-* [Smart Contracts](SmartConstracts)
+* [Smart Contracts](SmartContracts)
 * [Despliegue](Despliegue)
 
 **Crowdfunding**
