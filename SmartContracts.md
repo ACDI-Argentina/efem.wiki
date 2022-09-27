@@ -33,9 +33,9 @@ Sobre la red *RSK Testnet* están desplegados los siguientes smart contracts seg
 
 Sobre la red *RSK Mainnet* están desplegados los siguientes smart contracts según el diagrama visto en la sección anterior.
 
-- *DAO*: 
-- *Admin*: 
-- *Exchange Rate Provider*: 
+- *DAO*: 0x4FDaCd7A2E7734298fFf59eA11Df0Cb2B0bf3b70
+- *Admin*: 0x7D64C1532Efa7bd0d1554b4876d01e8c273fA129
+- *Exchange Rate Provider*: 0x6ccE02997A1D66a088DC7fdB59E808C40986fD2E
 
 *Avaldao*
 
@@ -44,5 +44,5 @@ Sobre la red *RSK Mainnet* están desplegados los siguientes smart contracts seg
 
 *Give4Forest*
 
-- Crowdfunding Vault:
-- Crowdfunding:
+- *Crowdfunding Vault*: 0x0D674BE058C0B5a2B25024ec048D297D00c1968b
+- *Crowdfunding*: 0x148407B605611238aC531a30Cc8F8BCfbDCCfC18
