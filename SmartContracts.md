@@ -39,8 +39,8 @@ Sobre la red *RSK Mainnet* están desplegados los siguientes smart contracts seg
 
 *Avaldao*
 
-- *Fondo de Garantía*: 
-- *Avaldao*: 
+- *Fondo de Garantía*: 0x7EBCA6DD2EFF325FfE68B2710F0f537ebc6D1Be9
+- *Avaldao*: 0x6DC9BCDD6fe5822D7E52Ac06E3ae740faa5d57a5
 
 *Give4Forest*
 
